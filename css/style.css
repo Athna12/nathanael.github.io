@@ -395,6 +395,25 @@ ul    { list-style: none; }
   animation: fadeUp .6s .42s forwards;
 }
 .meta-sep { color: var(--c-accent-text); margin: 0 .45rem; }
+.meta-line { display: block; line-height: 1.9; }
+.meta-key { display: inline-block; min-width: 9.5rem; font-weight: 700; color: var(--c-accent-text); }
+
+/* Bandeau "ce que je recherche" au-dessus du titre */
+.hero-eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--c-accent-text);
+  background: var(--c-accent-soft);
+  border-radius: 999px;
+  padding: .45rem .9rem;
+  margin-bottom: 1.4rem;
+  opacity: 0;
+  animation: fadeUp .6s .05s forwards;
+}
 
 .hero-ctas {
   display: flex;
@@ -1787,6 +1806,13 @@ ul    { list-style: none; }
 .vp-sheen {
   fill: url(#vpSheen);
   pointer-events: none;
+}
+
+/* Hero : lignes alternance / stage empilées sur mobile */
+@media (max-width: 600px) {
+  .meta-key { display: block; min-width: 0; }
+  .meta-line { margin-bottom: .5rem; }
+  .hero-eyebrow { letter-spacing: .08em; }
 }
 
 
